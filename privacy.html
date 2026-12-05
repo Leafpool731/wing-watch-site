@@ -35,14 +35,14 @@
 
   <section>
     <div class="wrap doc">
-      <p class="meta">Effective December 2, 2026. This policy covers the Wing Watch app for Android, the Wing Watch Admin moderation app, and this website.</p>
+      <p class="meta">Effective December 5, 2026. This policy covers the Wing Watch app for Android, the Wing Watch Admin moderation app, and this website.</p>
 
       <h2>What we collect</h2>
       <ul>
-        <li><strong>Reports you post:</strong> the bird type, what happened, the address or place, your notes, and when it happened. Reports are public: everyone using the app can see them. Each report is linked to your account (or your device's anonymous ID), but other users only see "Wing Watch member" or "Anonymous", never your email.</li>
+        <li><strong>Reports you post:</strong> the bird type, what happened, the address or place, your notes, and when it happened. We also save the map position (latitude and longitude) of that address, so the report can appear as a pin on the map. Reports are public: everyone using the app can see them. Each report is linked to your account (or your device's anonymous ID), but other users only see "Wing Watch member" or "Anonymous", never your email.</li>
         <li><strong>An anonymous ID:</strong> the first time you open the app, it gets a random ID so you can post reports and later edit or delete them without making an account.</li>
         <li><strong>Account details, if you create an account:</strong> your email address and password. Passwords are stored only in hashed form by our sign-in provider; we can't see them.</li>
-        <li><strong>Your location, only when you ask:</strong> when you tap "use my location" on New Report or the Route Planner, the app reads your phone's location to find your address or plan a walking route. While you follow a route, it keeps updating your position on the map. The app only uses location while it's open, never in the background. We don't store your coordinates; only the address you choose to put in a report is saved.</li>
+        <li><strong>Your location, only when you ask:</strong> if you allow it, the home map centers on where you are. When you tap "use my location" on New Report or the Route Planner, the app reads your phone's location to find your address or plan a walking route. While you follow a route, it keeps updating your position on the map. The app only uses location while it's open, never in the background. We don't store where you are; a report saves only the address you choose and that address's map position.</li>
         <li><strong>Bug reports you send:</strong> your description, your phone's model and Android version, the app version, and your email (or "anonymous").</li>
         <li><strong>Flags:</strong> if you flag a report as inappropriate, we record that your account or anonymous ID flagged it, and any reason you give.</li>
       </ul>
@@ -62,7 +62,8 @@
         <li><strong>Supabase</strong> hosts our database and sign-in, and stores everything listed above.</li>
         <li><strong>Geoapify</strong> receives addresses you type or the coordinates from "use my location", to suggest addresses and plan walking routes. Requests go through our server, not straight from your phone.</li>
         <li><strong>OpenStreetMap (Nominatim)</strong> receives addresses you type, to check they're real places.</li>
-        <li><strong>OpenStreetMap tile servers and unpkg</strong> serve the map images and map code, so like any website they see your IP address when the map loads.</li>
+        <li><strong>Google Maps</strong> draws the home map. Google receives your IP address and the area of the map you're viewing, and your location if you let the map center on you. Google's own privacy policy covers how it handles this.</li>
+        <li><strong>OpenStreetMap tile servers and unpkg</strong> serve the route map's images and map code, so like any website they see your IP address when the map loads.</li>
       </ul>
       <p>Wing Watch's moderators (a small group of team members) can see which account posted or flagged a report, so they can remove abuse and block accounts that break the rules.</p>
       <p>We may also disclose information if the law requires it.</p>
